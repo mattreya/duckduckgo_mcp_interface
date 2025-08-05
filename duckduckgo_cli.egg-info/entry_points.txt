@@ -1,0 +1,2 @@
+[console_scripts]
+ddg-cli = duckduckgo_cli.cli:main

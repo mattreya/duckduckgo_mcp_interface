@@ -1,0 +1,9 @@
+pyproject.toml
+duckduckgo_cli/__init__.py
+duckduckgo_cli/cli.py
+duckduckgo_cli.egg-info/PKG-INFO
+duckduckgo_cli.egg-info/SOURCES.txt
+duckduckgo_cli.egg-info/dependency_links.txt
+duckduckgo_cli.egg-info/entry_points.txt
+duckduckgo_cli.egg-info/requires.txt
+duckduckgo_cli.egg-info/top_level.txt
